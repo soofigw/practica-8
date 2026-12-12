@@ -1,0 +1,189 @@
+
+$ docker run -it --rm rockylinux/rockylinux:9 sh
+practica# set -e
+practica# cat /etc/os-release
+NAME="Rocky Linux"
+VERSION="9.9 (Blue Onyx)"
+RELEASE_TYPE="stable"
+ID="rocky"
+ID_LIKE="rhel centos fedora"
+VERSION_ID="9.9"
+PLATFORM_ID="platform:el9"
+PRETTY_NAME="Rocky Linux 9.9 (Blue Onyx)"
+ANSI_COLOR="0;32"
+LOGO="fedora-logo-icon"
+CPE_NAME="cpe:/o:rocky:rocky:9::baseos"
+HOME_URL="https://rockylinux.org/"
+VENDOR_NAME="RESF"
+VENDOR_URL="https://resf.org/"
+BUG_REPORT_URL="https://bugs.rockylinux.org/"
+SUPPORT_END="2032-05-31"
+ROCKY_SUPPORT_PRODUCT="Rocky-Linux-9"
+ROCKY_SUPPORT_PRODUCT_VERSION="9.9"
+REDHAT_SUPPORT_PRODUCT="Rocky Linux"
+REDHAT_SUPPORT_PRODUCT_VERSION="9.9"
+practica# rpm -q curl curl-minimal || true
+package curl is not installed
+curl-minimal-7.76.1-43.el9.aarch64
+practica# dnf swap -y curl-minimal curl
+Rocky Linux 9 - Base     [===                 ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - Base     [===                 ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - Base100% [====================]  12 kB/s | 4.3 kB     00:00 ETA
+Rocky Linux 9 - Base  2% [                    ]  68 kB/s | 287 kB     02:58 ETA
+Rocky Linux 9 - Base 25% [=====               ] 697 kB/s | 3.4 MB     00:14 ETA
+Rocky Linux 9 - Base 39% [=======-            ] 1.0 MB/s | 5.1 MB     00:07 ETA
+Rocky Linux 9 - Base 56% [===========         ] 1.4 MB/s | 7.3 MB     00:04 ETA
+Rocky Linux 9 - Base 73% [==============-     ] 1.7 MB/s | 9.6 MB     00:01 ETA
+Rocky Linux 9 - Base 83% [================-   ] 1.9 MB/s |  11 MB     00:01 ETA
+Rocky Linux 9 - Base 95% [=================== ] 2.1 MB/s |  12 MB     00:00 ETA
+Rocky Linux 9 - BaseOS                          4.4 MB/s |  13 MB     00:02
+Rocky Linux 9 - AppS     [   ===              ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - AppS     [      ===           ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - AppS     [         ===        ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - AppS     [            ===     ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - AppS  7% [=                   ] 3.4 MB/s | 1.0 MB     00:03 ETA
+Rocky Linux 9 - AppS 40% [========            ] 4.1 MB/s | 5.6 MB     00:01 ETA
+Rocky Linux 9 - AppS 74% [==============-     ] 5.1 MB/s |  12 MB     00:00 ETA
+Rocky Linux 9 - AppStream                       7.1 MB/s |  16 MB     00:02
+Rocky Linux 9 - Extr     [               ===  ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - Extr     [===                 ] ---  B/s |   0  B     --:-- ETA
+Rocky Linux 9 - Extras                           30 kB/s |  18 kB     00:00
+Dependencies resolved.
+======================================================================================
+ Package           Arch     Version           Repository                          Size
+======================================================================================
+Installing:
+ curl              aarch64  7.76.1-44.el9_9.1 baseos                             290 k
+Upgrading:
+ libcurl-minimal   aarch64  7.76.1-44.el9_9.1 baseos                             223 k
+Removing:
+ curl-minimal      aarch64  7.76.1-43.el9     @68d8ffd1b34f4929a49c402085ad8661  243 k
+
+Transaction Summary
+======================================================================================
+Install  1 Package
+Upgrade  1 Package
+Remove   1 Package
+
+Total download size: 513 k
+Downloading Packages:
+Rocky Linux 9 - Base     [===                 ] ---  B/s |   0  B     --:-- ETA
+(1/2): curl-7.76.1-4  0% [                    ] ---  B/s |   0  B     --:-- ETA
+(1/2): curl-7.76.1-44.el9_9.1.aarch64.rpm       1.1 MB/s | 290 kB     00:00
+(2/2): libcurl-minim 95% [=================== ] 1.9 MB/s | 491 kB     00:00 ETA
+(2/2): libcurl-minimal-7.76.1-44.el9_9.1.aarch6 795 kB/s | 223 kB     00:00
+--------------------------------------------------------------------------------
+Total                                           1.2 MB/s | 513 kB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+
+  Preparing        :  [============                                       ] 1/1
+  Preparing        :  [=========================                          ] 1/1
+  Preparing        :  [======================================             ] 1/1
+  Preparing        :                                                        1/1
+
+  Upgrading        : libcurl-minimal-7.76.1-44 [                          ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [=                         ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [===                       ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [=====                     ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [=======                   ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [========                  ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [==========                ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [============              ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [==============            ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [===============           ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [=================         ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [===================       ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [=====================     ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [=======================   ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [========================  ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44 [========================= ] 1/4
+  Upgrading        : libcurl-minimal-7.76.1-44.el9_9.1.aarch64              1/4
+
+  Installing       : curl-7.76.1-44.el9_9.1.aa [                          ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [=                         ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [==                        ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [===                       ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [====                      ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [=====                     ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [=======                   ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [========                  ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [=========                 ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [==========                ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [=================         ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [====================      ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [======================    ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [=======================   ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aa [========================= ] 2/4
+  Installing       : curl-7.76.1-44.el9_9.1.aarch64                         2/4
+
+  Erasing          : curl-minimal-7.76.1-43.el [                          ] 3/4
+  Erasing          : curl-minimal-7.76.1-43.el [==========                ] 3/4
+  Erasing          : curl-minimal-7.76.1-43.el9.aarch64                     3/4
+
+  Cleanup          : libcurl-minimal-7.76.1-43 [                          ] 4/4
+  Cleanup          : libcurl-minimal-7.76.1-43 [==================        ] 4/4
+  Cleanup          : libcurl-minimal-7.76.1-43.el9.aarch64                  4/4
+
+  Running scriptlet: libcurl-minimal-7.76.1-43.el9.aarch64                  4/4
+
+  Verifying        : curl-7.76.1-44.el9_9.1.aarch64                         1/4
+
+  Verifying        : libcurl-minimal-7.76.1-44.el9_9.1.aarch64              2/4
+
+  Verifying        : libcurl-minimal-7.76.1-43.el9.aarch64                  3/4
+
+  Verifying        : curl-minimal-7.76.1-43.el9.aarch64                     4/4
+
+Upgraded:
+  libcurl-minimal-7.76.1-44.el9_9.1.aarch64
+Installed:
+  curl-7.76.1-44.el9_9.1.aarch64
+Removed:
+  curl-minimal-7.76.1-43.el9.aarch64
+
+Complete!
+practica# curl --version | head -n 1
+curl 7.76.1 (aarch64-redhat-linux-gnu) libcurl/7.76.1 OpenSSL/3.5.9 zlib/1.2.11 nghttp2/1.43.0
+practica# curl -sSI --max-time 35 https://www.djangoproject.com
+HTTP/2 200
+server: nginx
+content-type: text/html; charset=utf-8
+content-language: en
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: same-origin
+cross-origin-opener-policy: same-origin
+expires: Sat, 12 Dec 2026 00:59:33 GMT
+cache-control: max-age=300
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+permissions-policy: interest-cohort=()
+x-xss-protection: 1; mode=block
+access-control-allow-origin: https://code.djangoproject.com
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Sat, 12 Dec 2026 00:56:21 GMT
+age: 107
+x-served-by: cache-fra-eddf8230069-FRA, cache-qro-mmqt1070020-QRO
+x-cache: HIT, HIT
+x-cache-hits: 23, 1
+x-timer: S1797036981.184539,VS0,VE1
+vary: Accept-Language, Accept-Encoding
+content-length: 20580
+
+practica# exit
+exit
+
+[código de salida: 0]
+
+$ docker run -it --rm rockylinux/rockylinux:9 sh
+practica# rpm -q curl curl-minimal || true
+package curl is not installed
+curl-minimal-7.76.1-43.el9.aarch64
+practica# exit
+exit
+
+[código de salida: 0]

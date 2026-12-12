@@ -1,0 +1,2 @@
+$ docker run --rm -v "$PWD:/app" -w /app node:24-alpine node hola.js
+Hola desde JavaScript (Node.js v24.24.0)
