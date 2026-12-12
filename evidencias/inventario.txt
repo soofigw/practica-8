@@ -1,0 +1,20 @@
+$ docker info --format \{\{.OSType\}\}/\{\{.Architecture\}\}
+linux/aarch64
+
+[código de salida: 0]
+$ docker image ls --filter reference=python:3.\*-slim --filter reference=node:24-alpine --filter reference=eclipse-temurin:25-jdk --filter reference=php:8.4-cli-alpine --filter reference=hola-\* --filter reference=ubuntu:24.04 --filter reference=debian:trixie --filter reference=alpine:3.22 --filter reference=rockylinux/rockylinux:9
+IMAGE                     ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:3.22               49340b346798       13.4MB         4.22MB
+debian:trixie             3cda3ca472ce        209MB           53MB
+eclipse-temurin:25-jdk    a3004be8af9d        615MB          154MB
+hola-javascript:latest    6eb296007840        239MB         62.4MB
+hola-php:latest           725d95aed7b4        151MB         41.6MB
+node:24-alpine            0b019592717d        239MB         62.8MB
+php:8.4-cli-alpine        27dfa2ee8fca        151MB         41.9MB
+python:3.13-slim          168d3a5d10f2        204MB         45.5MB
+python:3.14-slim          03d49e06b761        252MB         55.8MB
+python:3.9-slim           2d97f6910b16        211MB         47.5MB
+rockylinux/rockylinux:9   bb5755f96bec        280MB         67.5MB
+ubuntu:24.04              168a88cc61bd        141MB         30.9MB
+
+[código de salida: 0]

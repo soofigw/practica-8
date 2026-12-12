@@ -1,0 +1,89 @@
+$ docker run --rm -v ~/code/practica-8/lenguajes/javascript:/app -w /app node:24-alpine node hola.js
+Unable to find image 'node:24-alpine' locally
+24-alpine: Pulling from library/node
+99ee7f0c3959: Pulling fs layer
+899ab5687e22: Pulling fs layer
+9da433b04da5: Pulling fs layer
+4e20e3c0ec3a: Pulling fs layer
+99ee7f0c3959: Download complete
+4e20e3c0ec3a: Download complete
+56543e2295a6: Download complete
+28b20c233568: Download complete
+9da433b04da5: Download complete
+9da433b04da5: Pull complete
+899ab5687e22: Download complete
+4e20e3c0ec3a: Pull complete
+899ab5687e22: Pull complete
+99ee7f0c3959: Pull complete
+Digest: sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+Status: Downloaded newer image for node:24-alpine
+Hola desde JavaScript (Node.js v24.24.0)
+
+[código de salida: 0]
+$ docker run --rm -v ~/code/practica-8/lenguajes/java:/app -w /app eclipse-temurin:25-jdk java Hola.java
+Unable to find image 'eclipse-temurin:25-jdk' locally
+25-jdk: Pulling from library/eclipse-temurin
+a5170a2976ed: Pulling fs layer
+1806de545c79: Pulling fs layer
+d9711e48cf8a: Pulling fs layer
+cb456b7bdd30: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+f6109c31cbb5: Pulling fs layer
+a5170a2976ed: Download complete
+cb456b7bdd30: Download complete
+1806de545c79: Download complete
+4f4fb700ef54: Download complete
+9cdc51056683: Download complete
+883d27094d5a: Download complete
+d9711e48cf8a: Download complete
+d9711e48cf8a: Pull complete
+cb456b7bdd30: Pull complete
+1806de545c79: Pull complete
+f6109c31cbb5: Download complete
+a5170a2976ed: Pull complete
+4f4fb700ef54: Pull complete
+f6109c31cbb5: Pull complete
+Digest: sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+Status: Downloaded newer image for eclipse-temurin:25-jdk
+Hola desde Java 25.0.5.1
+
+[código de salida: 0]
+$ docker run --rm -v ~/code/practica-8/lenguajes/php:/app -w /app php:8.4-cli-alpine php hola.php
+Unable to find image 'php:8.4-cli-alpine' locally
+8.4-cli-alpine: Pulling from library/php
+9da433b04da5: Pulling fs layer
+a53f5dbf09a9: Pulling fs layer
+814663b2dc6f: Pulling fs layer
+097421f9bb29: Pulling fs layer
+41203bc8dd79: Pulling fs layer
+e8601c60238e: Pulling fs layer
+a5e94d05235a: Pulling fs layer
+ca194ec9e442: Pulling fs layer
+01c258faced5: Pulling fs layer
+69a02f4c275b: Pulling fs layer
+9da433b04da5: Already exists
+814663b2dc6f: Download complete
+a53f5dbf09a9: Download complete
+ca194ec9e442: Download complete
+a5e94d05235a: Download complete
+01c258faced5: Download complete
+097421f9bb29: Download complete
+69a02f4c275b: Download complete
+75132f8e049e: Download complete
+eadc7f237616: Download complete
+41203bc8dd79: Download complete
+a53f5dbf09a9: Pull complete
+01c258faced5: Pull complete
+41203bc8dd79: Pull complete
+097421f9bb29: Pull complete
+69a02f4c275b: Pull complete
+e8601c60238e: Download complete
+814663b2dc6f: Pull complete
+ca194ec9e442: Pull complete
+a5e94d05235a: Pull complete
+e8601c60238e: Pull complete
+Digest: sha256:27dfa2ee8fca616cd19da27b5e14393f0345e531a258d19182fbb0534b17353f
+Status: Downloaded newer image for php:8.4-cli-alpine
+Hola desde PHP 8.4.28
+
+[código de salida: 0]

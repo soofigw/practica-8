@@ -1,0 +1,86 @@
+$ docker build --progress=plain -t hola-javascript .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 109B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 101B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+#5 resolve docker.io/library/node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [3/3] COPY hola.js .
+#7 DONE 0.0s
+
+#8 exporting to image
+#8 exporting layers 0.0s done
+#8 exporting manifest sha256:85a64d2c9e5465690ce85d0042e81f6aeaff7523a4c40c4119075a90fcbb5553 done
+#8 exporting config sha256:a69a623bc23801487a2c1a732e27720953ddefd538e9416c7e825a590384e961 done
+#8 exporting attestation manifest sha256:770034a61b7ab59b25637971d35e741b9a754a6ef765fb44a8ab1baae498b476 done
+#8 exporting manifest list sha256:6eb2960078400025cd28067a2697544b5dc8a66973ea581b2404e74cfa96a770 done
+#8 naming to docker.io/library/hola-javascript:latest done
+#8 unpacking to docker.io/library/hola-javascript:latest done
+#8 DONE 0.0s
+
+[código de salida: 0]
+$ docker run --rm hola-javascript
+Hola desde JavaScript (Node.js v24.24.0)
+
+[código de salida: 0]
+$ docker build --progress=plain -t hola-php .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 114B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/php:8.4-cli-alpine
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 89B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/php:8.4-cli-alpine@sha256:27dfa2ee8fca616cd19da27b5e14393f0345e531a258d19182fbb0534b17353f
+#5 resolve docker.io/library/php:8.4-cli-alpine@sha256:27dfa2ee8fca616cd19da27b5e14393f0345e531a258d19182fbb0534b17353f done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [3/3] COPY hola.php .
+#7 DONE 0.0s
+
+#8 exporting to image
+#8 exporting layers 0.0s done
+#8 exporting manifest sha256:99908009e3eab6131fa3efa4d26a7eeb976db581299af7e6c6fea365c29ed9c5 done
+#8 exporting config sha256:73581b3959d353c606ca20af721c55d6d4e19d710c249aa71d8b35b3df040ca8 done
+#8 exporting attestation manifest sha256:cd3095b46c8eadf2300008ca3606b15856b742c9b2337841c9b2ff19eb552ff9 done
+#8 exporting manifest list sha256:725d95aed7b453a77592c0c15a70f9cbf91cab5c892639c005e4932e86f69ef9 done
+#8 naming to docker.io/library/hola-php:latest done
+#8 unpacking to docker.io/library/hola-php:latest done
+#8 DONE 0.0s
+
+[código de salida: 0]
+$ docker run --rm hola-php
+Hola desde PHP 8.4.28
+
+[código de salida: 0]
